@@ -1,5 +1,22 @@
 export type AnalysisStatus = 'pending' | 'processing' | 'done' | 'error'
 
+export type Analysis = {
+  id: string
+  user_id: string
+  created_at: string
+  file_name: string
+  file_path: string
+  pdf_format: string // 'cretop' | 'nice' | 'generic'
+  company_name: string | null
+  biz_number: string | null
+  ceo_name: string | null
+  industry: string | null
+  employee_count: number | null
+  status: AnalysisStatus
+  error_message: string | null
+  analysis_result: AnalysisResult | null
+}
+
 export type PersonaOpinion = {
   name: string       // 예: "재무 컨설턴트"
   role: string       // 예: "숫자 뒤의 진짜 의미를 읽는다"
